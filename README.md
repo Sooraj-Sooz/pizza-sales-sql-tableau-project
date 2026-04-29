@@ -63,10 +63,8 @@ The goal of this project was to perform end-to-end data analysis by calculating 
 # 📷 Dashboard Preview
 
 ## Home Dashboard
-(Add dashboard screenshot here)
 
 ## Best & Worst Sellers Dashboard
-(Add dashboard screenshot here)
 
 ---
 
